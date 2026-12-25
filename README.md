@@ -1,7 +1,8 @@
 # Canteen Queue
 
-A token queue for Banyan Court Canteen: students take a token on their phone, sit down, and the page tells them when it
-is their turn. This repository starts as the canteen's information page; the queue app arrives in Task 2.
+Banyan Court Canteen token queue project.
+
+A token queue for Banyan Court Canteen: students take a token on their phone, sit down, and the page tells them when it is their turn. This repository starts as the canteen's information page; the queue app arrives in Task 2.
 
 ## Run it
 
